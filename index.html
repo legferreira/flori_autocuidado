@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Escalda-pés | Flori</title>
+  <meta name="description" content="Passo a passo e cuidados para usar o escalda-pés do kit Flori.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --creme: #FDFBF5;
+      --rosa: #EDBFD8;
+      --rosa-claro: #F7E3EE;
+      --lima: #C9E372;
+      --lima-claro: #EEF5D3;
+      --oliva: #CDD98D;
+      --roxo: #3E2F59;
+      --branco: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--creme);
+      color: var(--roxo);
+      font-family: "Inter", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+    main { max-width: 680px; margin: 0 auto; padding: 32px 18px 48px; }
+    .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--roxo); }
+    .marca svg { width: 36px; height: 36px; }
+    .marca span { font-family: "Baloo 2", Arial, sans-serif; font-weight: 700; font-size: 28px; line-height: 1; }
+    h1, h2 { font-family: "Baloo 2", Arial, sans-serif; line-height: 1.15; margin: 0; }
+    h1 { font-size: 34px; margin-top: 28px; }
+    h2 { font-size: 24px; margin-bottom: 12px; }
+    .intro { margin: 10px 0 0; font-size: 18px; }
+    section { background: var(--branco); border-radius: 18px; padding: 22px 20px; margin-top: 22px; }
+    section.rosa { background: var(--rosa-claro); }
+    section.lima { background: var(--lima-claro); }
+    ul, ol { margin: 0; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    ol.passos { list-style: none; padding: 0; counter-reset: passo; }
+    ol.passos li { counter-increment: passo; display: grid; grid-template-columns: 36px 1fr; gap: 12px; margin-bottom: 14px; }
+    ol.passos li::before {
+      content: counter(passo);
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--lima); color: var(--roxo);
+      font-family: "Baloo 2", Arial, sans-serif; font-weight: 700; font-size: 19px;
+      display: grid; place-items: center;
+    }
+    .destaque { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    .chip { background: var(--branco); border: 1.5px solid var(--rosa); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 15px; }
+    strong { font-weight: 600; }
+    .aviso { font-size: 15px; margin-top: 24px; }
+    .rodape { margin-top: 28px; text-align: center; font-size: 15px; }
+    .botao {
+      display: inline-block; margin-top: 10px; padding: 12px 22px; border-radius: 12px;
+      background: var(--lima); color: var(--roxo); font-weight: 600; text-decoration: none;
+    }
+    .botao:focus-visible, .marca:focus-visible { outline: 3px solid var(--roxo); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="marca" href="https://www.floriwebapp.com.br" aria-label="Flori, página inicial">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <ellipse cx="200" cy="99.6" rx="71.4" ry="95.2" fill="#EDBFD8"/>
+        <ellipse cx="300.2" cy="172.4" rx="71.4" ry="95.2" fill="#EDBFD8" transform="rotate(72 300.2 172.4)"/>
+        <ellipse cx="262" cy="290.3" rx="71.4" ry="95.2" fill="#EDBFD8" transform="rotate(144 262 290.3)"/>
+        <ellipse cx="138" cy="290.3" rx="71.4" ry="95.2" fill="#EDBFD8" transform="rotate(216 138 290.3)"/>
+        <ellipse cx="99.8" cy="172.4" rx="71.4" ry="95.2" fill="#EDBFD8" transform="rotate(288 99.8 172.4)"/>
+        <circle cx="200" cy="205" r="61" fill="#C9E372"/>
+        <circle cx="200" cy="205" r="22" fill="#3E2F59"/>
+      </svg>
+      <span>flori</span>
+    </a>
+
+    <h1>Escalda-pés: um momento de cuidado para você</h1>
+    <p class="intro">Um escalda-pés morno ajuda o corpo a desacelerar e traz uma sensação de conforto. É um bom jeito de relaxar no fim do dia, inclusive nos dias de menstruação.</p>
+    <div class="destaque" aria-label="Resumo">
+      <span class="chip">Água de 36 °C a 40 °C</span>
+      <span class="chip">15 a 20 minutos</span>
+      <span class="chip">Uso externo</span>
+    </div>
+
+    <section class="rosa">
+      <h2>O que você vai precisar</h2>
+      <ul>
+        <li>O sachê de sais do kit, ou 1 colher de sopa cheia dos sais</li>
+        <li>Uma bacia em que seus pés caibam com folga</li>
+        <li>Água morna, o suficiente para cobrir os pés até os tornozelos</li>
+        <li>Uma toalha</li>
+        <li>Um lugar confortável para sentar</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Passo a passo</h2>
+      <ol class="passos">
+        <li><span>Coloque na bacia água <strong>morna, entre 36 °C e 40 °C</strong>, até a altura dos tornozelos.</span></li>
+        <li><span><strong>Teste a temperatura com o pulso ou o cotovelo</strong> antes de colocar os pés. A água deve estar agradável, nunca quente a ponto de arder.</span></li>
+        <li><span>Coloque o conteúdo do sachê, ou 1 colher de sopa cheia dos sais, e mexa com a mão para dissolver.</span></li>
+        <li><span>Sente-se, mergulhe os pés com cuidado e relaxe por <strong>15 a 20 minutos</strong>.</span></li>
+        <li><span>Se a água esfriar, acrescente um pouco de água morna longe dos pés e teste de novo antes de voltar.</span></li>
+        <li><span>No final, <strong>seque bem os pés</strong>, inclusive entre os dedos. Se quiser, passe um hidratante.</span></li>
+      </ol>
+    </section>
+
+    <section class="lima">
+      <h2>Para aproveitar ainda mais</h2>
+      <ul>
+        <li>Deixe o celular de lado e coloque uma música calma.</li>
+        <li>Respire fundo e devagar algumas vezes.</li>
+        <li>Tome um copo de água no final.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Cuidados importantes</h2>
+      <ul>
+        <li>Se você tem menos de 18 anos, <strong>peça ajuda a um adulto</strong> para preparar a água quente.</li>
+        <li>Não use se houver feridas, cortes, bolhas ou irritação na pele dos pés.</li>
+        <li>Quem tem diabetes, problemas de circulação ou pouca sensibilidade nos pés, ou está grávida, deve conversar com um profissional de saúde antes de usar.</li>
+        <li>Se a pele arder, coçar ou ficar vermelha, retire os pés, enxágue com água limpa e não use mais.</li>
+        <li>Os sais são só para uso externo: não ingira e guarde longe do alcance de crianças pequenas, em local seco.</li>
+      </ul>
+    </section>
+
+    <p class="aviso">Este conteúdo é informativo e não substitui a orientação de um profissional de saúde.</p>
+
+    <div class="rodape">
+      <p>Quer entender melhor o seu ciclo?</p>
+      <a class="botao" href="https://www.floriwebapp.com.br">Conheça o Flori</a>
+    </div>
+  </main>
+</body>
+</html>
